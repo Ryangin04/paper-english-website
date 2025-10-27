@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Paper & English - 努力を、アートにする。結果ではなく、努力の過程を美しく肯定するブランド。">
+<meta name="keywords" content="学習,アート,手書き,勉強,自己肯定,ブランド">
+<title>Paper & English - 努力を、アートにする</title>
+<link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com/)">
+<link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com/)" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== FOUNDATIONAL STYLES - ブランドの基盤 ===== */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+```
+    :root {
+        /* Brand Color Palette - ブランドカラー */
+        --color-paper: #F8F5F2;
+        --color-ink: #333333;
+        --color-wax: #800020;
+        --color-wax-light: #A0002D;
+
+        /* Typography - タイポグラフィ */
+        --font-serif: 'Noto Serif JP', serif;
+        --font-sans: 'Noto Sans JP', sans-serif;
+
+        /* Spacing - 余白の美学 */
+        --spacing-xs: 1rem;
+        --spacing-sm: 2rem;
+        --spacing-md: 4rem;
+        --spacing-lg: 6rem;
+        --spacing-xl: 8rem;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--color-paper);
+        color: var(--color-ink);
+        line-height: 1.8;
+        overflow-x: hidden;
+    }
+
+    /* ===== ANIMATION PHILOSOPHY - 呼吸のようなアニメーション ===== */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .fade-in {
+        opacity: 0;
+        animation: fadeInUp 1.2s ease-out forwards;
+    }
+
+    /* ===== SECTION 0: MAIN VISUAL - 心の奥底への問いかけ ===== */
+    .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: linear-gradient(rgba(248, 245, 242, 0.85), rgba(248, 245, 242, 0.85)),
+                    url('data:image/svg+xml,<svg xmlns="<http://www.w3.org/2000/svg>" viewBox="0 0 1200 800"><rect fill="%23E8E5E2" width="1200" height="800"/><path d="M600 200 L650 300 L750 320 L675 395 L695 500 L600 450 L505 500 L525 395 L450 320 L550 300 Z" fill="%23D0C5B8" opacity="0.3"/></svg>');
+        background-size: cover;
+        background-position: center;
+        padding: var(--spacing-sm);
+        position: relative;
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at center, transparent 0%, rgba(248, 245, 242, 0.4) 100%);
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .brand-mantra {
+        font-family: var(--font-serif);
+        font-size: clamp(2.5rem, 6vw, 5rem);
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        margin-bottom: var(--spacing-sm);
+        color: var(--color-ink);
+    }
+
+    .brand-name {
+        font-family: var(--font-serif);
+        font-size: clamp(1.2rem, 2.5vw, 2rem);
+        font-weight: 400;
+        letter-spacing: 0.2em;
+        color: var(--color-wax);
+    }
+
+    .scroll-indicator {
+        position: absolute;
+        bottom: var(--spacing-md);
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.875rem;
+        letter-spacing: 0.15em;
+        color: var(--color-ink);
+        opacity: 0.6;
+        animation: float 2s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translate(-50%, 0); }
+        50% { transform: translate(-50%, 10px); }
+    }
+
+    /* ===== SHARED SECTION STYLES - セクション共通スタイル ===== */
+    section {
+        padding: var(--spacing-xl) var(--spacing-sm);
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section-title {
+        font-family: var(--font-serif);
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        font-weight: 600;
+        text-align: center;
+        margin-bottom: var(--spacing-md);
+        letter-spacing: 0.05em;
+    }
+
+    .section-subtitle {
+        font-family: var(--font-sans);
+        font-size: clamp(1rem, 2vw, 1.25rem);
+        text-align: center;
+        margin-bottom: var(--spacing-sm);
+        font-weight: 300;
+        line-height: 2;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* ===== SECTION 1: QUESTION - 顧客のペインへの共鳴 ===== */
+    .question-section {
+        background-color: var(--color-paper);
+    }
+
+    .question-text {
+        font-size: clamp(1.1rem, 2vw, 1.4rem);
+        line-height: 2.2;
+        margin-bottom: var(--spacing-sm);
+        text-align: center;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+        font-weight: 300;
+    }
+
+    /* ===== SECTION 2: BELIEF (WHY) - 揺るぎない信念 ===== */
+    .belief-section {
+        background-color: var(--color-wax);
+        color: var(--color-paper);
+        padding: var(--spacing-xl) var(--spacing-sm);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .belief-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 30% 50%, rgba(160, 0, 45, 0.3) 0%, transparent 50%);
+    }
+
+    .belief-section .section-title {
+        color: var(--color-paper);
+        position: relative;
+        z-index: 1;
+    }
+
+    .belief-statement {
+        font-family: var(--font-serif);
+        font-size: clamp(1.3rem, 3vw, 2.2rem);
+        line-height: 2;
+        text-align: center;
+        font-weight: 400;
+        max-width: 900px;
+        margin: 0 auto;
+        letter-spacing: 0.05em;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* ===== SECTION 3: PHILOSOPHY (HOW) - 実践哲学 ===== */
+    .philosophy-section {
+        background-color: var(--color-paper);
+    }
+
+    .philosophy-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-md);
+    }
+
+    .philosophy-card {
+        text-align: center;
+        padding: var(--spacing-sm);
+    }
+
+    .philosophy-icon {
+        font-size: 3rem;
+        margin-bottom: var(--spacing-xs);
+        color: var(--color-wax);
+    }
+
+    .philosophy-title {
+        font-family: var(--font-serif);
+        font-size: 1.3rem;
+        margin-bottom: var(--spacing-xs);
+        font-weight: 600;
+    }
+
+    .philosophy-text {
+        font-size: 0.95rem;
+        line-height: 1.8;
+        color: #666;
+        font-weight: 300;
+    }
+
+    /* ===== SECTION 4: PRODUCT (WHAT) - 信念の結晶 ===== */
+    .product-section {
+        background-color: #EFEBE8;
+        padding: var(--spacing-xl) var(--spacing-sm);
+    }
+
+    .product-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-md);
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .product-image {
+        width: 100%;
+        max-width: 500px;
+        aspect-ratio: 4/3;
+        background: linear-gradient(135deg, #D0C5B8 0%, #E8E5E2 100%);
+        border: 1px solid #D0C5B8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        color: var(--color-ink);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-details {
+        text-align: center;
+        max-width: 600px;
+    }
+
+    .product-name {
+        font-family: var(--font-serif);
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: var(--spacing-xs);
+        font-weight: 600;
+    }
+
+    .product-tagline {
+        font-size: clamp(1rem, 2vw, 1.3rem);
+        margin-bottom: var(--spacing-sm);
+        color: var(--color-wax);
+        font-weight: 400;
+    }
+
+    .product-description {
+        font-size: 1rem;
+        line-height: 2;
+        margin-bottom: var(--spacing-sm);
+        font-weight: 300;
+    }
+
+    .cta-button {
+        display: inline-block;
+        padding: 1rem 3rem;
+        background-color: var(--color-wax);
+        color: var(--color-paper);
+        text-decoration: none;
+        font-family: var(--font-sans);
+        font-size: 1.1rem;
+        letter-spacing: 0.1em;
+        transition: all 0.4s ease;
+        border: 2px solid var(--color-wax);
+        margin-top: var(--spacing-sm);
+    }
+
+    .cta-button:hover {
+        background-color: transparent;
+        color: var(--color-wax);
+    }
+
+    /* ===== SECTION 5: REVOLUTION - 内なる革命 ===== */
+    .revolution-section {
+        background-color: var(--color-paper);
+    }
+
+    .revolution-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-md);
+    }
+
+    .revolution-card {
+        padding: var(--spacing-sm);
+        text-align: center;
+        border-top: 2px solid var(--color-wax);
+    }
+
+    .revolution-title {
+        font-family: var(--font-serif);
+        font-size: 1.4rem;
+        margin-bottom: var(--spacing-xs);
+        color: var(--color-wax);
+        font-weight: 600;
+    }
+
+    .revolution-text {
+        font-size: 1rem;
+        line-height: 2;
+        font-weight: 300;
+        color: #555;
+    }
+
+    /* ===== FOOTER - 静かな余韻 ===== */
+    footer {
+        background-color: var(--color-ink);
+        color: var(--color-paper);
+        padding: var(--spacing-md) var(--spacing-sm);
+        text-align: center;
+    }
+
+    .footer-links {
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .footer-links a {
+        color: var(--color-paper);
+        text-decoration: none;
+        margin: 0 var(--spacing-xs);
+        font-size: 0.95rem;
+        letter-spacing: 0.1em;
+        transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+        color: var(--color-wax-light);
+    }
+
+    .social-links {
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .social-links a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        margin: 0 0.5rem;
+        border: 1px solid var(--color-paper);
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-paper);
+        text-decoration: none;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+    }
+
+    .social-links a:hover {
+        background-color: var(--color-wax);
+        border-color: var(--color-wax);
+    }
+
+    .copyright {
+        font-size: 0.875rem;
+        letter-spacing: 0.1em;
+        opacity: 0.8;
+    }
+
+    /* ===== RESPONSIVE DESIGN - 詩的な読書体験の保持 ===== */
+    @media (max-width: 768px) {
+        :root {
+            --spacing-sm: 1.5rem;
+            --spacing-md: 2.5rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 5rem;
+        }
+
+        .philosophy-grid,
+        .revolution-grid {
+            grid-template-columns: 1fr;
+            gap: var(--spacing-sm);
+        }
+
+        .product-container {
+            gap: var(--spacing-sm);
+        }
+
+        .scroll-indicator {
+            bottom: var(--spacing-sm);
+        }
+    }
+</style>
+
+```
+
+</head>
+<body>
+<!-- SECTION 0: MAIN VISUAL - ブランド・マントラへの出会い -->
+<section class="hero">
+<div class="hero-content fade-in">
+<h1 class="brand-mantra">努力を、アートにする。</h1>
+<p class="brand-name">Paper & English</p>
+</div>
+<div class="scroll-indicator">SCROLL</div>
+</section>
+
+```
+<!-- SECTION 1: QUESTION - ユミの心への問いかけ（ペインへの共鳴） -->
+<section class="question-section">
+    <h2 class="section-title fade-in">Are you tired?</h2>
+    <p class="question-text fade-in">
+        SNSを見ていると、自分だけが前に進んでいない気がして、<br>
+        焦ってしまうこと、ありませんか？
+    </p>
+    <p class="question-text fade-in">
+        誰かの評価のためじゃない、<br>
+        自分だけの静かな時間の価値を見失いそうになることは？
+    </p>
+</section>
+
+<!-- SECTION 2: BELIEF (WHY) - ブランドの揺るぎない信念 -->
+<section class="belief-section">
+    <h2 class="section-title fade-in">Our Belief</h2>
+    <p class="belief-statement fade-in">
+        結果ばかりが求められるこの世界で、<br>
+        静かで、目に見えない努力の過程こそが、<br>
+        何よりも美しく、価値のあるものだと信じています。
+    </p>
+</section>
+
+<!-- SECTION 3: PHILOSOPHY (HOW) - ブランドの実践哲学 -->
+<section class="philosophy-section">
+    <h2 class="section-title fade-in">The Philosophy of "Paper & English"</h2>
+    <div class="philosophy-grid">
+        <div class="philosophy-card fade-in">
+            <div class="philosophy-icon">✍️</div>
+            <h3 class="philosophy-title">創業者の原体験</h3>
+            <p class="philosophy-text">
+                挫折の中で見つけた、努力そのものを愛する力。その魂の叫びが、このブランドを生みました。
+            </p>
+        </div>
+        <div class="philosophy-card fade-in">
+            <div class="philosophy-icon">📜</div>
+            <h3 class="philosophy-title">手書きへの固執</h3>
+            <p class="philosophy-text">
+                非効率だからこそ、美しい。一画一画に宿る、人間らしさと丁寧さを大切にしています。
+            </p>
+        </div>
+        <div class="philosophy-card fade-in">
+            <div class="philosophy-icon">🎨</div>
+            <h3 class="philosophy-title">知性と芸術の融合</h3>
+            <p class="philosophy-text">
+                学びは美しく、美しさは知的であるべき。その両輪が、あなたの日常を豊かにします。
+            </p>
+        </div>
+        <div class="philosophy-card fade-in">
+            <div class="philosophy-icon">🕯️</div>
+            <h3 class="philosophy-title">神聖な体験設計</h3>
+            <p class="philosophy-text">
+                私たちの作品との出会いは、偶然ではなく必然。あなたのデスクを聖域に変える儀式です。
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: PRODUCT (WHAT) - 信念の結晶としてのプロダクト -->
+<section class="product-section">
+    <div class="product-container">
+        <div class="product-image fade-in">
+            Amulet Frame
+        </div>
+        <div class="product-details">
+            <h2 class="product-name fade-in">Amulet Frame</h2>
+            <p class="product-tagline fade-in">あなたのデスクを、聖域に変える一枚。</p>
+            <p class="product-description fade-in">
+                これは単なるフレームではありません。あなたの努力を見守り、認め、祝福する、静かな守護者です。手書きの英文と繊細なアートが、毎日の学びを特別な儀式へと昇華させます。
+            </p>
+            <a href="#contact" class="cta-button fade-in">この物語を、あなたの手に</a>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 5: REVOLUTION - 顧客に訪れる内なる革命 -->
+<section class="revolution-section">
+    <h2 class="section-title fade-in">A Quiet Revolution</h2>
+    <div class="revolution-grid">
+        <div class="revolution-card fade-in">
+            <h3 class="revolution-title">習慣が、やる気を超える</h3>
+            <p class="revolution-text">
+                モチベーションに頼らない。あなたのデスクに静かに存在するアートが、自然と学びへの扉を開きます。
+            </p>
+        </div>
+        <div class="revolution-card fade-in">
+            <h3 class="revolution-title">過程が、結果を愛しくする</h3>
+            <p class="revolution-text">
+                一つ一つの努力が、どれほど美しいか。その真実を知ることで、結果は後からついてきます。
+            </p>
+        </div>
+        <div class="revolution-card fade-in">
+            <h3 class="revolution-title">自己肯定が、あなたを自由にする</h3>
+            <p class="revolution-text">
+                誰かと比べる必要はありません。努力している今この瞬間の自分を、心から愛せるようになります。
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER - 静かな余韻 -->
+<footer>
+    <div class="footer-links">
+        <a href="#story">Our Story</a>
+    </div>
+    <div class="social-links">
+        <a href="<https://www.instagram.com/>" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+        </a>
+    </div>
+    <p class="copyright">© 2025 Paper & English. All rights reserved.</p>
+</footer>
+
+<script>
+    // ===== SCROLL ANIMATION - 呼吸のようなアニメーション =====
+
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+        threshold: 0.2,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                // Add staggered delay for multiple elements
+                setTimeout(() => {
+                    entry.target.style.animationPlayState = 'running';
+                    entry.target.style.opacity = '1';
+                }, index * 150);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // Observe all fade-in elements
+    document.addEventListener('DOMContentLoaded', () => {
+        const fadeElements = document.querySelectorAll('.fade-in');
+        fadeElements.forEach(el => {
+            el.style.animationPlayState = 'paused';
+            observer.observe(el);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    });
+
+    // Parallax effect for hero section (subtle)
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector('.hero-content');
+        if (hero && scrolled < window.innerHeight) {
+            hero.style.transform = `translateY(${scrolled * 0.3}px)`;
+            hero.style.opacity = 1 - (scrolled / window.innerHeight) * 0.5;
+        }
+    });
+</script>
+
+```
+
+</body>
+</html>
